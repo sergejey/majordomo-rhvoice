@@ -9,6 +9,7 @@
  */
 //
 //
+include_once(dirname(__FILE__) . '/rhvoice_text.inc.php');
 class rhvoice extends module
 {
 
@@ -25,6 +26,16 @@ class rhvoice extends module
         $this->title = "RHVoice";
         $this->module_category = "<#LANG_SECTION_APPLICATIONS#>";
         $this->checkInstalled();
+    }
+
+    /**
+     * Localized module text with English fallback.
+     *
+     * @access public
+     */
+    function t($key, $default = '')
+    {
+        return rhvoice_text($key, $default);
     }
 
     /**
@@ -182,7 +193,7 @@ class rhvoice extends module
             $use_rest_api = isset($this->config['USE_REST_API']) ? $this->config['USE_REST_API'] : 0;
             if (($event == 'SAY' || $event == 'SAYTO' || $event == 'SAYREPLY') && !$use_rest_api) {
                 $voice = $this->config['VOICE'];
-                DebMes("Processing $event: " . json_encode($details, JSON_UNESCAPED_UNICODE), 'terminals');
+                DebMes(sprintf($this->t('RHVOICE_LOG_PROCESSING', 'Processing %s: %s'), $event, json_encode($details, JSON_UNESCAPED_UNICODE)), 'terminals');
                 $out = '';
                 $message = $details['MESSAGE'];
                 $level = $details['IMPORTANCE'];
