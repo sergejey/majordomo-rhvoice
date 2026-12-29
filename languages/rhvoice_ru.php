@@ -21,7 +21,21 @@ $dictionary = array(
     'VOICE_ANATOL' => 'Анатоль (украинский)',
     'VOICE_MARIANNA' => 'Марьяна (украинский)',
     'VOICE_VOLODYMYR' => 'Владимир (украинский)',
-    'RHVOICE_RATE' => 'Скорость речи, % (100 = обычная):'
+    'RHVOICE_RATE' => 'Скорость речи, % (100 = обычная):',
+    'RHVOICE_CLOSE' => 'Закрыть',
+    'RHVOICE_ABOUT_MODULE' => 'Модуль RHVoice.',
+    'RHVOICE_DISCUSSION' => 'Обсуждение модуля',
+    'RHVOICE_HERE' => 'здесь',
+    'RHVOICE_OR' => 'или',
+    'RHVOICE_ON_FORUM' => 'на форуме',
+    'RHVOICE_HELP_INSTALL_DETAILS' => 'Подробнее про установку можно почитать',
+    'RHVOICE_HELP_DEPS' => 'Сначала устанавливаем зависимости:',
+    'RHVOICE_HELP_BUILD' => 'Затем собираем RHVoice:',
+    'RHVOICE_HELP_CHECK' => 'Проверить можно так:',
+    'RHVOICE_HELP_OR_ALT' => 'или так:',
+    'RHVOICE_USE_REST_API' => 'Использовать RESTAPI https://github.com/Aculeasis/rhvoice-rest',
+    'RHVOICE_REST_API_IP' => 'Введите IP-адрес устройства с RESTAPI и портом:',
+    'RHVOICE_LOG_PROCESSING' => 'Обработка %s: %s',
 );
 
 foreach ($dictionary as $k => $v) {

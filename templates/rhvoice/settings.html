@@ -45,17 +45,17 @@
     </script>
         <div class="form-group">
             <div class="controls">
-                <label><input type="checkbox" id="use_rest_api" name="use_rest_api" value="1" [#if USE_REST_API="1"#] checked[#endif#] onClick='useRestApi();'>Использовать RESTAPI https://github.com/Aculeasis/rhvoice-rest</label>
+                <label><input type="checkbox" id="use_rest_api" name="use_rest_api" value="1" [#if USE_REST_API="1"#] checked[#endif#] onClick='useRestApi();'><#LANG_RHVOICE_USE_REST_API#></label>
             </div>
         </div>
         <div id="use_rest_api_details" class="form-group" [#if USE_REST_API!="1"#] style="display:none"[#endif#]>
             <div class="controls">
-                <label>Введите IP адрес устройства где установлено RESTAPI с портом :</label>
+                <label><#LANG_RHVOICE_REST_API_IP#></label>
                 <input type="text"  name="ip_for_userestapi" value="[#IP_FOR_USERESTAPI#]">
             </div>
         </div>
         <div class="form-actions">
-            <button type="submit" name="subm" value="Submit" class="btn btn-primary"><#LANG_UPDATE#></button>
+            <button type="submit" name="subm" value="<#LANG_SUBMIT#>" class="btn btn-primary"><#LANG_UPDATE#></button>
             <input type="hidden" name="view_mode" value="update_settings">
             <input type="hidden" name="mode" value="update">
         </div>
